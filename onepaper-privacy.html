@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - One Paper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+    <style>
+        /* Colours from the One Paper app theme (ui/theme/Color.kt): Sovereign Navy & Gold. */
+        :root {
+            --primary: #09152D;          /* OnePaperNavy */
+            --primary-light: #1E293B;    /* OnePaperNavyLight */
+            --accent: #D97706;           /* OnePaperGold */
+            --accent-dark: #92400E;      /* OnePaperGoldDark */
+            --accent-tint: #FEF3C7;      /* OnePaperGoldLight */
+            --text-dark: #0F172A;        /* TextPrimary */
+            --text-muted: #475569;       /* TextSecondary */
+            --bg-page: #F8FAFC;          /* GameCanvas */
+            --bg-card: #FFFFFF;          /* GameSurface */
+            --bg-chip: #F1F5F9;          /* GameSurfaceLighter */
+            --border-color: #E2E8F0;     /* GameBorder */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            line-height: 1.65;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: 20px;
+            box-shadow: 0 4px 24px rgba(9, 21, 45, 0.06);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1E293B 0%, #09152D 60%, #050C1A 100%);
+            border-bottom: 4px solid var(--accent);
+            color: #FFFFFF;
+            padding: 48px 40px;
+            text-align: left;
+        }
+
+        .header .badge {
+            display: inline-block;
+            background: rgba(217, 119, 6, 0.18);
+            color: #FCD34D;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        .header h1 {
+            font-family: 'Lilita One', 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 34px;
+            margin-bottom: 8px;
+            letter-spacing: 0.3px;
+        }
+
+        .header h1 .gold {
+            color: #FBBF24;
+        }
+
+        .header p {
+            color: #CBD5E1;
+            font-size: 15px;
+            max-width: 620px;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 18px 40px;
+            background: var(--bg-chip);
+            border-bottom: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .meta-item strong {
+            color: var(--text-dark);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 36px;
+            margin-bottom: 14px;
+            border-bottom: 2px solid var(--bg-chip);
+            padding-bottom: 8px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p, ul, ol {
+            margin-bottom: 16px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        li::marker {
+            color: var(--accent);
+        }
+
+        strong {
+            color: var(--text-dark);
+        }
+
+        a {
+            color: var(--accent-dark);
+            font-weight: 500;
+        }
+
+        .highlight-box {
+            background: var(--accent-tint);
+            border-left: 4px solid var(--accent);
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 0 0 32px;
+            font-size: 14px;
+            color: #78350F;
+        }
+
+        .highlight-box strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 15px;
+            color: var(--accent-dark);
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        th {
+            background: var(--bg-page);
+            color: var(--text-dark);
+            font-weight: 600;
+            padding: 12px 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .perm-tag {
+            display: inline-block;
+            background: #EEF2F6;
+            color: var(--primary);
+            font-family: monospace;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 6px;
+            white-space: nowrap;
+            margin: 1px 0;
+        }
+
+        .footer {
+            padding: 30px 40px;
+            background: var(--primary);
+            text-align: center;
+            font-size: 13px;
+            color: #94A3B8;
+        }
+
+        .footer a {
+            color: #FBBF24;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 12px;
+            }
+            .header {
+                padding: 32px 20px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .meta-bar {
+                padding: 14px 20px;
+            }
+            .content {
+                padding: 24px 20px;
+            }
+            .footer {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="badge">Official Privacy Disclosure</span>
+        <h1>Privacy Policy for One <span class="gold">Paper</span></h1>
+        <p>How One Paper handles your information while you prepare for exams and job tests.</p>
+    </div>
+
+    <div class="meta-bar">
+        <div class="meta-item"><strong>Developer:</strong> DUNIA Studio</div>
+        <div class="meta-item"><strong>Application:</strong> One Paper</div>
+        <div class="meta-item"><strong>Effective Date:</strong> December 3, 2026</div>
+        <div class="meta-item"><strong>Last Updated:</strong> December 3, 2026</div>
+    </div>
+
+    <div class="content">
+
+        <div class="highlight-box">
+            <strong>📄 Your study data stays on your phone</strong>
+            One Paper has no accounts and no servers of our own. We do not collect, store or sell your personal data.
+            The app is supported by ads; our advertising partner collects some device information to show them, as explained in section 7.
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>
+            This Privacy Policy explains how the mobile application <strong>One Paper</strong> (&quot;the app&quot;), published on
+            Google Play by <strong>DUNIA Studio</strong> (&quot;we&quot;, &quot;us&quot; or &quot;our&quot;), handles your information.
+        </p>
+        <p>
+            By installing and using One Paper, you agree to the practices described in this policy.
+        </p>
+
+        <h2>2. Information Stored on Your Device</h2>
+        <p>To work, the app keeps the following <strong>only on your phone</strong>, in the app's private storage:</p>
+        <ul>
+            <li><strong>Profile:</strong> the name and avatar you choose (optional, up to 24 characters), used in leagues and duels.</li>
+            <li><strong>Progress:</strong> your answers, scores, stars, streaks, XP, quests and achievements.</li>
+            <li><strong>Settings:</strong> the exam or job you are preparing for, sound on/off and your reminder time.</li>
+        </ul>
+        <p>
+            We never receive this information. League opponents in the app are computer-generated, not real people.
+        </p>
+
+        <h2>3. Device Backup</h2>
+        <p>
+            If Android backup is turned on for your Google account, Android may include the app's data in your device backup so it
+            can be restored on a new phone. That backup is handled by Google under
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; we cannot access it.
+            You can turn backup off in your phone's settings.
+        </p>
+
+        <h2>4. Nearby Duels (Local Network)</h2>
+        <p>
+            When you choose to start or join a nearby duel, the app finds the other player on the same Wi-Fi network and connects to
+            their device directly. During the duel, only your chosen name, your answers and your score are sent between the two phones.
+            Nothing passes through our servers (we have none), and nothing is kept after the duel ends.
+        </p>
+
+        <h2>5. Sharing Challenges &amp; Results</h2>
+        <p>
+            If you tap <strong>Share</strong>, the app opens Android's share menu with a message containing your name, score, the subject
+            and a challenge code. You choose the app to share it with (for example WhatsApp), and that app's own privacy policy then applies.
+            The app never shares anything unless you tap Share.
+        </p>
+
+        <h2>6. Device Permissions</h2>
+        <p>The table below explains every permission One Paper uses:</p>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Classification</th>
+                        <th>Why the app needs it</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="perm-tag">INTERNET</span><br/><span class="perm-tag">ACCESS_NETWORK_STATE</span><br/><span class="perm-tag">ACCESS_WIFI_STATE</span><br/><span class="perm-tag">CHANGE_WIFI_MULTICAST_STATE</span></td>
+                        <td>Network</td>
+                        <td>Finding and connecting to another player on the same Wi-Fi for nearby duels, and loading ads.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">POST_NOTIFICATIONS</span></td>
+                        <td>Notifications</td>
+                        <td>Daily study reminders at the time you pick. They are scheduled on your phone, not sent from a server.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">RECEIVE_BOOT_COMPLETED</span></td>
+                        <td>System Utility (Boot)</td>
+                        <td>Re-scheduling your study reminder after the phone restarts.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">AD_ID</span></td>
+                        <td>Advertising</td>
+                        <td>Lets our ad partner use your device's advertising ID to serve and measure ads (see section 7).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>The app does not access your precise location, contacts, camera, microphone, photos or files.</p>
+
+        <h2>7. Advertising</h2>
+        <p>
+            The app is free and is supported by ads served by <strong>Google AdMob</strong>, a service of Google LLC.
+            To show ads, measure them and prevent fraud, AdMob may automatically collect and process:
+        </p>
+        <ul>
+            <li>Device identifiers, such as your device's advertising ID</li>
+            <li>Your IP address and the approximate location derived from it</li>
+            <li>Information about your device and the app, such as device model, operating system and language</li>
+            <li>How you interact with ads, such as which ads you see and tap</li>
+        </ul>
+        <p>
+            This information is collected by Google, not by us, and is handled under
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. See also
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>.
+        </p>
+        <p><strong>Your choices about ads:</strong></p>
+        <ul>
+            <li>Where the law requires it (for example in the European Economic Area and the UK), the app asks for your consent before
+                personalised ads are shown, and you can change your choice in the app.</li>
+            <li>You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings
+                (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
+            <li>If you opt out, you will still see ads, but they will be less relevant to you.</li>
+        </ul>
+        <p>
+            Apart from our ad partner, the app contains no analytics, tracking or crash-reporting services, and we do not sell your data.
+        </p>
+
+        <h2>8. Data Retention &amp; Deletion</h2>
+        <ul>
+            <li><strong>No server data:</strong> because we do not store your personal information on servers, there is no remote data of yours for us to keep or delete.</li>
+            <li><strong>Full control:</strong> you can change your name in the app at any time.</li>
+            <li><strong>Delete everything:</strong> clearing the app's data (Settings → Apps → One Paper → Storage → Clear data) or uninstalling the app erases all of your progress and settings from your phone.</li>
+        </ul>
+
+        <h2>9. Children's Privacy</h2>
+        <p>
+            One Paper is a study tool for students preparing for exams and job tests, and it is not directed at children under 13.
+            We do not knowingly collect personal information from children under 13. Ads in the app are set to be suitable for a
+            general audience. If you believe a child under 13 has used the app in a way that concerns you, contact us and we will help.
+        </p>
+
+        <h2>10. Changes to This Privacy Policy</h2>
+        <p>
+            If the app changes in a way that affects your privacy (for example, adding online features or new partners), we will update
+            this page and its &quot;Last Updated&quot; date before the change is released.
+        </p>
+
+        <h2>11. Contact Information</h2>
+        <p>If you have questions or concerns about your privacy or this policy, please reach out to us:</p>
+        <p>
+            <strong>DUNIA Studio</strong><br/>
+            Email: <a href="mailto:duniastudio.pk@gmail.com">duniastudio.pk@gmail.com</a><br/>
+            Website: <a href="https://duniahouse.com" target="_blank" rel="noopener">duniahouse.com</a>
+        </p>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 DUNIA Studio. All rights reserved.</p>
+        <p style="margin-top: 6px;">One Paper &bull; <a href="https://duniahouse.com" target="_blank" rel="noopener">duniahouse.com</a></p>
+    </div>
+</div>
+
+</body>
+</html>
