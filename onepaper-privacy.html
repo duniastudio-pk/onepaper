@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - One Paper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+    <style>
+        /* Colours from the One Paper app theme (ui/theme/Color.kt): Sovereign Navy & Gold. */
+        :root {
+            --primary: #09152D;          /* OnePaperNavy */
+            --primary-light: #1E293B;    /* OnePaperNavyLight */
+            --accent: #D97706;           /* OnePaperGold */
+            --accent-dark: #92400E;      /* OnePaperGoldDark */
+            --accent-tint: #FEF3C7;      /* OnePaperGoldLight */
+            --text-dark: #0F172A;        /* TextPrimary */
+            --text-muted: #475569;       /* TextSecondary */
+            --bg-page: #F8FAFC;          /* GameCanvas */
+            --bg-card: #FFFFFF;          /* GameSurface */
+            --bg-chip: #F1F5F9;          /* GameSurfaceLighter */
+            --border-color: #E2E8F0;     /* GameBorder */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            line-height: 1.65;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: 20px;
+            box-shadow: 0 4px 24px rgba(9, 21, 45, 0.06);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1E293B 0%, #09152D 60%, #050C1A 100%);
+            border-bottom: 4px solid var(--accent);
+            color: #FFFFFF;
+            padding: 48px 40px;
+            text-align: left;
+        }
+
+        .header .badge {
+            display: inline-block;
+            background: rgba(217, 119, 6, 0.18);
+            color: #FCD34D;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        .header h1 {
+            font-family: 'Lilita One', 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 34px;
+            margin-bottom: 8px;
+            letter-spacing: 0.3px;
+        }
+
+        .header h1 .gold {
+            color: #FBBF24;
+        }
+
+        .header p {
+            color: #CBD5E1;
+            font-size: 15px;
+            max-width: 620px;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 18px 40px;
+            background: var(--bg-chip);
+            border-bottom: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .meta-item strong {
+            color: var(--text-dark);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 36px;
+            margin-bottom: 14px;
+            border-bottom: 2px solid var(--bg-chip);
+            padding-bottom: 8px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p, ul, ol {
+            margin-bottom: 16px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        li::marker {
+            color: var(--accent);
+        }
+
+        strong {
+            color: var(--text-dark);
+        }
+
+        a {
+            color: var(--accent-dark);
+            font-weight: 500;
+        }
+
+        .highlight-box {
+            background: var(--accent-tint);
+            border-left: 4px solid var(--accent);
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 0 0 32px;
+            font-size: 14px;
+            color: #78350F;
+        }
+
+        .highlight-box strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 15px;
+            color: var(--accent-dark);
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        th {
+            background: var(--bg-page);
+            color: var(--text-dark);
+            font-weight: 600;
+            padding: 12px 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .perm-tag {
+            display: inline-block;
+            background: #EEF2F6;
+            color: var(--primary);
+            font-family: monospace;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 6px;
+            white-space: nowrap;
+            margin: 1px 0;
+        }
+
+        .footer {
+            padding: 30px 40px;
+            background: var(--primary);
+            text-align: center;
+            font-size: 13px;
+            color: #94A3B8;
+        }
+
+        .footer a {
+            color: #FBBF24;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 12px;
+            }
+            .header {
+                padding: 32px 20px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .meta-bar {
+                padding: 14px 20px;
+            }
+            .content {
+                padding: 24px 20px;
+            }
+            .footer {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="badge">Official Privacy Disclosure</span>
+        <h1>Privacy Policy for One <span class="gold">Paper</span></h1>
+        <p>How One Paper handles your information while you prepare for exams and job tests.</p>
+    </div>
+
+    <div class="meta-bar">
+        <div class="meta-item"><strong>Developer:</strong> DUNIA Studio</div>
+        <div class="meta-item"><strong>Application:</strong> One Paper</div>
+        <div class="meta-item"><strong>Effective Date:</strong> December 15, 2026</div>
+        <div class="meta-item"><strong>Last Updated:</strong> December 19, 2026</div>
+    </div>
+
+    <div class="content">
+
+        <div class="highlight-box">
+            <strong>📄 Your study data stays on your phone</strong>
+            Your answers, progress and settings are kept only on your phone. Online play is optional: if you choose to
+            play other people live, you sign in with Google, and we store your name, your Google email and a random account ID (no phone number or
+            password), as explained in section 5. We do not sell your data. The app currently shows no ads (see section 8). If you report a question, the report is sent to us without your name. The app also downloads
+            new and corrected questions from our server, which sends nothing about you.
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>
+            This Privacy Policy explains how the mobile application <strong>One Paper</strong> (&quot;the app&quot;), published on
+            Google Play by <strong>DUNIA Studio</strong> (&quot;we&quot;, &quot;us&quot; or &quot;our&quot;), handles your information.
+        </p>
+        <p>
+            By installing and using One Paper, you agree to the practices described in this policy.
+        </p>
+
+        <h2>2. Information Stored on Your Device</h2>
+        <p>To work, the app keeps the following <strong>only on your phone</strong>, in the app's private storage:</p>
+        <ul>
+            <li><strong>Profile:</strong> the name and avatar you choose (up to 24 characters), shown in duels. If you play online, they
+                are also your online name and avatar (see section 5).</li>
+            <li><strong>Progress:</strong> your answers, scores, mistakes, saved questions, study streak, rank and rewards.</li>
+            <li><strong>Settings:</strong> the exam or job you are preparing for, sound on/off and your reminder time.</li>
+        </ul>
+        <p>
+            Apart from what section 5 describes for online play, we never receive this information. Your duel results are also kept
+            only on your phone. Every opponent in a duel is a real person; the app has no computer players.
+        </p>
+
+        <h2>3. Device Backup</h2>
+        <p>
+            If Android backup is turned on for your Google account, Android may include the app's data in your device backup so it
+            can be restored on a new phone. That backup is handled by Google under
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; we cannot access it.
+            You can turn backup off in your phone's settings.
+        </p>
+
+        <h2>4. Nearby Duels (Local Network)</h2>
+        <p>
+            When you choose to start or join a nearby duel, the app finds the other player on the same Wi-Fi network and connects to
+            their device directly. During the duel, only your chosen name, your answers and your score are sent between the two phones.
+            Nothing passes through our servers, and nothing is kept after the duel ends.
+        </p>
+
+        <h2>5. Online Play (Optional)</h2>
+        <p>
+            You can play live duels against a friend (by sharing a room code) or against a random player. This is optional; the rest
+            of the app works fully without it. Online play is provided using <strong>Supabase</strong> (Supabase, Inc.), which hosts our
+            online service on servers in <strong>Mumbai, India</strong>. Everything sent between the app and these servers is encrypted
+            in transit.
+        </p>
+        <p><strong>Your online account.</strong> An online account is created only if you choose to continue with Google, either when
+            you first set up the app or when you want to play online. It is optional: studying works without it. Your name in the app becomes your online name. It has no phone number or password. We store:</p>
+        <ul>
+            <li>a random account ID;</li>
+            <li>your Google email address, to sign you in (see below);</li>
+            <li>your name and avatar;</li>
+            <li>when you created the account and accepted the online rules;</li>
+            <li>when you last used online play (updated at most once an hour when you open the Arena), so that unused accounts can be
+                deleted (see section 9).</li>
+        </ul>
+        <p>
+            Your name and avatar can be seen by other online players. Names must be unique, so before your name is saved the app
+            sends the name you want to our server to check that it is free and allowed; that check is not stored. Names are checked
+            against a list of words that are not allowed. A sign-in token is kept on your phone so you stay signed in.
+        </p>
+        <p>
+            <strong>Signing in with Google.</strong> Google is the only way to sign in for online play. Google confirms your sign-in
+            and our server keeps your Google email address, so you can get your name and rating back on a new phone. Our sign-in
+            service may also receive the name and profile picture link of your Google account; the app does not use or show them.
+            Other players never see your email. You can sign out at any time; deleting your online account
+            deletes the email too.
+        </p>
+        <p><strong>During a match.</strong></p>
+        <ul>
+            <li><strong>Finding an opponent:</strong> while you search for a random opponent, your account ID waits in a queue. It is
+                removed once you are matched or stop searching (at the latest within a few minutes).</li>
+            <li><strong>Match rooms:</strong> each match has a room that records the two players' account IDs. Rooms are deleted
+                automatically about 2 hours after they are opened.</li>
+            <li><strong>The match itself:</strong> your name, avatar, the questions, your answers, your answer times and the scores are
+                sent between the two phones through Supabase. These messages are passed on live and are not stored.</li>
+            <li><strong>Results:</strong> the final result is saved on your phone, like other duels. Nearby (same Wi-Fi) games
+                are not sent to our server.</li>
+            <li><strong>Ratings (online matches only):</strong> when an online match ends, each phone sends its score to our server so
+                the match can be rated. The two reports are kept with the match room and deleted with it (about 2 hours). We keep a
+                record of each rated game (the exam track, the two account IDs, the scores and the rating change) and your rating in each
+                exam track, with your number of games, wins, losses and draws, your best rating, and your place at the end of each
+                month. The rankings in the app (this week's points, this month's rating and best rating) show your name, avatar and
+                numbers to other players once your rating is settled. All of this is deleted when you delete your online account;
+                in past game records your account ID is then removed.</li>
+            <li><strong>Question difficulty (rated matches only):</strong> after a rated match, your phone sends which questions
+                you got right or wrong. These only change each question's difficulty score, so that players of a similar level get
+                questions that suit them; we keep a total per question, not your answers. A note that your phone sent them for that
+                match (your account ID, the match and the time) is kept so a match is counted only once, and is deleted with your
+                online account.</li>
+        </ul>
+        <p><strong>Reports and blocks.</strong> After an online match you can report or block your opponent.</p>
+        <ul>
+            <li>A report stores your account ID, the reported player's account ID and name, the reason you picked
+                (offensive name, cheating or something else) and the time. Reports are reviewed by us and are not visible to other
+                players. We keep them until they are reviewed, and for no longer than 12 months.</li>
+            <li>A block stores your account ID and the blocked player's account ID, so that you are not matched together in random
+                games. It is kept until you delete your online account.</li>
+        </ul>
+        <p>
+            <strong>Question reports (optional).</strong> You can report a problem with any question, even if you never play online.
+            The report holds the question and its answer, the problem you picked, any details you type, the app version and the time. It does not
+            hold your name or account ID, so please don't type personal information in it. If you are offline, it waits on your
+            phone and is sent later. We keep question reports for no longer than 12 months.
+        </p>
+        <p>
+            <strong>Question updates.</strong> When you open the app with an internet connection (at most every few hours), it
+            checks our server for new and corrected questions and downloads them, so they work offline afterwards. This happens
+            whether or not you play online. It sends no account, name or progress; only the technical data below.
+        </p>
+        <p>
+            <strong>Technical data.</strong> Like any online service, Supabase processes your IP address and basic technical details
+            (such as the time of a request) to connect you and keep the service secure. These are kept in short-lived server logs.
+        </p>
+
+        <h2>6. Sharing &amp; Links to Other Sites</h2>
+        <p>
+            When you invite a friend to an online duel and tap <strong>Share</strong> or <strong>WhatsApp</strong>, the app opens
+            Android's share menu with a message holding the room code and a link to One Paper on Google Play. You choose the app to
+            share it with, and that app's own privacy policy then applies. The app never shares anything unless you tap Share.
+        </p>
+        <p>
+            Under <strong>Settings → Follow us</strong>, the app links to our pages on Facebook, Instagram, YouTube and TikTok. Tapping
+            one opens that site or app, whose own privacy policy applies. The app sends nothing to them.
+        </p>
+
+        <h2>7. Device Permissions</h2>
+        <p>The table below explains every permission One Paper uses:</p>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Classification</th>
+                        <th>Why the app needs it</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="perm-tag">INTERNET</span><br/><span class="perm-tag">ACCESS_NETWORK_STATE</span><br/><span class="perm-tag">ACCESS_WIFI_STATE</span><br/><span class="perm-tag">CHANGE_WIFI_MULTICAST_STATE</span></td>
+                        <td>Network</td>
+                        <td>Finding and connecting to another player on the same Wi-Fi for nearby duels, online play (if you use it), sending question reports and downloading question updates.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">POST_NOTIFICATIONS</span></td>
+                        <td>Notifications</td>
+                        <td>Daily study reminders at the time you pick. They are scheduled on your phone, not sent from a server.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">RECEIVE_BOOT_COMPLETED</span></td>
+                        <td>System Utility (Boot)</td>
+                        <td>Re-scheduling your study reminder after the phone restarts.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">VIBRATE</span></td>
+                        <td>Feedback</td>
+                        <td>A short vibration on a wrong answer or a win, if Sound and vibration is on in Settings.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">WAKE_LOCK</span><br/><span class="perm-tag">FOREGROUND_SERVICE</span></td>
+                        <td>Added by Google libraries</td>
+                        <td>Added by Android's background-task library, which Google's libraries use. One Paper doesn't use them for any feature of its own.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">USE_BIOMETRIC</span><br/><span class="perm-tag">USE_FINGERPRINT</span></td>
+                        <td>Added by Google libraries</td>
+                        <td>Added by Android's sign-in library (Credential Manager), which can use them for passkeys. One Paper never asks for your fingerprint.</td>
+                    </tr>
+                    <tr>
+                        <td><span class="perm-tag">AD_ID</span><br/><span class="perm-tag">ACCESS_ADSERVICES_AD_ID</span><br/><span class="perm-tag">ACCESS_ADSERVICES_ATTRIBUTION</span><br/><span class="perm-tag">ACCESS_ADSERVICES_TOPICS</span></td>
+                        <td>Advertising</td>
+                        <td>Added by the Google ads library. Ads are switched off in the current version, so these are not used (see section 8).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>The app does not access your precise location, contacts, camera, microphone, photos or files.</p>
+
+        <h2>8. Advertising</h2>
+        <p>
+            <strong>The current version of One Paper shows no ads.</strong> The app includes Google's ads library
+            (<strong>Google AdMob</strong>, a service of Google LLC), but it is switched off: it does not start, makes no requests and
+            does not read your advertising ID.
+        </p>
+        <p>
+            If we turn ads on in a future version, we will update this section before that version is released. AdMob would then
+            collect information such as your device's advertising ID, your IP address and the approximate location derived from it,
+            device and app details, and how you interact with ads, under
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Where the law
+            requires it (for example in the European Economic Area and the UK), the app would ask for your consent before showing
+            personalised ads.
+        </p>
+        <p>
+            Apart from the online service described in section 5, the app contains no analytics, tracking or crash-reporting
+            services, and we do not sell your data.
+        </p>
+
+        <h2>9. Data Retention &amp; Deletion</h2>
+        <ul>
+            <li><strong>On your phone:</strong> clearing the app's data (Settings → Apps → One Paper → Storage → Clear data) or uninstalling
+                the app erases all of your progress and settings from your phone.</li>
+            <li><strong>Your online account:</strong> you can delete it at any time in the app under <strong>Profile → ⚙️ Settings → Online →
+                Delete online data</strong>. This immediately and permanently deletes your account ID, name, avatar, Google email,
+                ratings (with your best rating and monthly places), the notes of answers sent after rated matches, your blocks, and any match rooms or queue entries linked to you. Reports you made stay for review but
+                no longer identify you.</li>
+            <li><strong>Unused accounts:</strong> an online account made in an early version of the app and never connected to Google is deleted automatically,
+                in the same way, after 12 months without any online use. (Such an account can only be used from the phone that made it,
+                so once that phone stops coming online it can never be used again.) If you come back later, you can sign in with Google to
+                start a new one. Accounts connected to Google are not deleted for being unused; you can delete them
+                yourself at any time. A sign-in that never got as far as a name (for example, you signed in with Google but never
+                finished setting up) is deleted after 30 days, with its email.</li>
+            <li><strong>Reports about a deleted account</strong> keep the reported name, so that we can still review them, for no longer
+                than 12 months.</li>
+            <li><strong>Without the app:</strong> if you can no longer open the app (for example, you uninstalled it), email us from the
+                contact details below with your online name and we will delete your online account within 30 days. Uninstalling the
+                app does not delete your online account by itself, so email us if you want it deleted.</li>
+            <li><strong>Changing your details:</strong> you can change your name and avatar in the app at any time; your online name
+                changes with it.</li>
+        </ul>
+
+        <h2>10. Children's Privacy</h2>
+        <p>
+            One Paper is a study tool for students preparing for exams and job tests, and it is not directed at children under 13.
+            We do not knowingly collect personal information from children under 13, and online play is meant for players aged 13 and
+            over.  If you believe a child under 13 has used the app in a
+            way that concerns you, contact us and we will help.
+        </p>
+
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>
+            If the app changes in a way that affects your privacy (for example, adding online features or new partners), we will update
+            this page and its &quot;Last Updated&quot; date before the change is released.
+        </p>
+
+        <h2>12. Contact Information</h2>
+        <p>If you have questions or concerns about your privacy or this policy, please reach out to us:</p>
+        <p>
+            <strong>DUNIA Studio</strong><br/>
+            Email: <a href="mailto:duniastudio.pk@gmail.com">duniastudio.pk@gmail.com</a><br/>
+            Website: <a href="https://duniahouse.com" target="_blank" rel="noopener">duniahouse.com</a>
+        </p>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 DUNIA Studio. All rights reserved.</p>
+        <p style="margin-top: 6px;">One Paper &bull; <a href="https://duniahouse.com" target="_blank" rel="noopener">duniahouse.com</a></p>
+    </div>
+</div>
+
+</body>
+</html>
